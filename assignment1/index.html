@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gaurav Task</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <h1>TO THE NEW</h1>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Quick Help</a></li>
+        </ul>
+    </nav>
+</header>
+
+<hr>
+
+<main>
+    <div class="main_div">
+        <div class="heading">
+            <h3>Bug Report</h3>
+        </div>
+
+        <form class="report-form">
+            <label>Title:*</label>
+            <input type="text" required>
+
+            <label>Description:*</label>
+            <textarea required></textarea>
+
+            <label>Operating system:*</label>
+            <select required>
+                <option>Windows XP</option>
+                <option>Windows 10</option>
+                <option>Linux</option>
+                <option>MacOS</option>
+            </select>
+
+            <label>Product:*</label>
+            <select required>
+                <option>Formoid</option>
+                <option>Product A</option>
+                <option>Product B</option>
+            </select>
+
+            <label>Version:*</label>
+            <input required style="width: 120px;" type="text" class="version-input">
+
+            <label>License:</label>
+            <div class="radio-group">
+                <label><input type="radio" name="license"> Free</label>
+                <label><input type="radio" name="license"> Business</label>
+            </div>
+
+            <label>Severity:</label>
+            <select >
+                <option>Critical</option>
+                <option>Major</option>
+                <option>Minor</option>
+            </select>
+
+           <label>Attachments:</label>
+
+<div class="file-wrapper">
+    <input type="file" id="fileUpload">
+    <div class="file-display">No file selected</div>
+    <label for="fileUpload" class="file-btn">Choose File</label>
+</div>
+
+
+            <div class="submit-form">
+                <button type="submit">Send</button>
+            </div>
+        </form>
+    </div>
+</main>
+
+</body>
+</html>

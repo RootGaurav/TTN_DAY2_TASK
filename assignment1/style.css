@@ -1,0 +1,161 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    color: #2aa198;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav li {
+    margin-left: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #2aa198;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #000;
+}
+
+hr {
+    margin-bottom: 30px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+}
+
+.main_div {
+    width: 380px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.heading {
+    background-color: #b5babd;
+    padding: 10px;
+    font-weight: bold;
+}
+.heading h3 {
+    margin-left: 5px;
+    color: #ffffff;
+}
+.report-form {
+    padding: 15px;
+    background-color: #f3f6f8;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+input[type="text"],
+textarea,
+select {
+    width: 100%;
+    padding: 6px;
+    margin-top: 5px;
+    border: 1px solid #bbb;
+    border-radius: 3px;
+}
+
+textarea {
+    height: 70px;
+    resize: none;
+}
+
+.small-input {
+    width: 80px;
+}
+
+select {
+    background-color: #1abc9c;
+    color: white;
+    border: none;
+}
+
+.radio-group {
+    margin-top: 5px;
+    display: flex;
+    gap: 40%;
+}
+
+.radio-group label {
+    margin-right: 15px;
+    font-size: 14px;
+}
+
+.submit-form {
+    text-align: right;
+    margin-top: 15px;
+}
+
+button {
+    padding: 8px 16px;
+    background-color: #1abc9c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #169c81;
+}
+.version-input {
+    width: 40px;          
+    height: 28px;
+}
+
+.file-wrapper {
+    display: flex;
+    align-items: center;
+    border: 1px solid #bbb;
+    background-color: #fff;
+    height: 30px;
+    margin-top: 5px;
+}
+
+.file-wrapper input[type="file"] {
+    display: none;
+}
+
+.file-display {
+    flex: 1;
+    padding: 0 8px;
+    font-size: 12px;
+    color: #555;
+    border-right: 1px solid #bbb;
+    line-height: 30px;
+}
+
+.file-btn {
+    position: relative;
+    top: -5px;
+    
+    font-size: 12px;
+    background-color: #e6e6e6;
+    border-left: 1px solid #bbb;
+    cursor: pointer;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}

@@ -1,0 +1,43 @@
+body {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.container {
+    width: 600px;
+    height: 600px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    grid-template-areas:
+        "a b c"
+        "d e f"
+        "g h i";
+
+    gap: 10px;
+}
+
+.box{
+    background-color: #39ac65;
+    color: white;
+    padding: 20px;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.box:hover {
+    background-color: #b2cf5c;
+    cursor: pointer;
+}
+
+.box1 { grid-area: a; }
+.box2 { grid-area: b; }
+.box3 { grid-area: c; }
+.box4 { grid-area: d; }
+.box5 { grid-area: e; }
+.box6 { grid-area: f; }
+.box7 { grid-area: g; }
+.box8 { grid-area: h; }
+.box9 { grid-area: i; }
